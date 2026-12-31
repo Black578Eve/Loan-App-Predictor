@@ -7,18 +7,18 @@ st.title("💰Loan Approval Predictor")
 st.caption("Will the bank approve your loan? I checked the data.")
 
 data = [
-    ["Ada", 450000, 1000000, 780, "Own"],
-    ["Bola", 180000, 2000000, 520, "Rent"],
-    ["Chidi", 700000, 1500000, 810, "Own"],
-    ["Damilola", 120000, 800000, 480, "Rent"],
-    ["Emeka", 350000, 1200000, 690, "Mortgage"],
-    ["Fatima", 900000, 3000000, 760, "Own"],
-    ["Grace", 250000, 2500000, 540, "Rent"],
-    ["Hassan", 550000, 900000, 720, "Mortgage"],
-    ["Ife", 150000, 500000, 610, "Rent"],
+    ["Jay", 450000, 1000000, 780, "Own"],
+    ["Betty", 180000, 2000000, 520, "Rent"],
+    ["Caleb", 700000, 1500000, 810, "Own"],
+    ["Daniel", 120000, 800000, 480, "Rent"],
+    ["Ellie", 350000, 1200000, 690, "Mortgage"],
+    ["Falieur", 900000, 3000000, 760, "Own"],
+    ["Gabby", 250000, 2500000, 540, "Rent"],
+    ["Heseuf", 550000, 900000, 720, "Mortgage"],
+    ["Ivy", 150000, 500000, 610, "Rent"],
     ["John", 800000, 4000000, 580, "Mortgage"],
     ["Kemi", 400000, 700000, 800, "Own"],
-    ["Ladi", 200000, 1800000, 500, "Rent"],
+    ["Larie", 200000, 1800000, 500, "Rent"],
 ]
 
 df = pd.DataFrame(data, columns=["Name", "Income", "Loan", "CreditScore", "Housing"])
